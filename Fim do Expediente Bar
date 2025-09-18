@@ -1,0 +1,418 @@
+extends Control
+
+
+
+
+
+func _on_mainbutton_pressed() -> void:
+	$mainlayer.hide()
+	$itaipava.show()
+	$brahama.hide()
+	$refrigerantes.hide()
+	$diversos.hide()
+	$CanvasLayer.show()
+
+
+func _on_button_pressed() -> void:
+	$mainlayer.hide()
+	$itaipava.show()
+	$brahama.hide()
+	$refrigerantes.hide()
+	$diversos.hide()
+
+
+func _on_button_2_pressed() -> void:
+	$mainlayer.hide()
+	$itaipava.hide()
+	$brahama.show()
+	$refrigerantes.hide()
+	$diversos.hide()
+
+func _on_button_3_pressed() -> void:
+	$mainlayer.hide()
+	$itaipava.hide()
+	$brahama.hide()
+	$refrigerantes.show()
+	$diversos.hide()
+
+func _on_button_4_pressed() -> void:
+	$mainlayer.hide()
+	$itaipava.hide()
+	$brahama.hide()
+	$refrigerantes.hide()
+	$diversos.show()
+
+
+var counter: int = 0
+
+@onready var counter_label: Label = $"itaipava/Ita500="
+@onready var mais_nus: Button = $"itaipava/Ita500+"
+@onready var minus_button: Button = $"itaipava/Ita500-"
+
+func _ready() -> void:
+	mais_nus.pressed.connect(_on_maisnus_pressed)
+	minus_button.pressed.connect(_on_minus_pressed)
+	update_label()
+
+func update_label() -> void:
+	counter_label.text = "%d" % counter
+
+func _on_minus_pressed() -> void:
+	counter -= 1
+	update_label()
+
+func _on_maisnus_pressed() -> void:
+	counter += 1
+	update_label()
+
+var counter1: int = 0
+
+@onready var counter_label1: Label = $"itaipava/Ita1l="
+@onready var mais_nus1: Button = $"itaipava/Ita1l+"
+@onready var minus_button1: Button = $"itaipava/Ita1l-"
+
+func _ready1() -> void:
+	mais_nus1.pressed.connect(_on_maisnus_pressed1)
+	minus_button1.pressed.connect(_on_minus_pressed1)
+	update_label1()
+
+func update_label1() -> void:
+	counter_label1.text = "%d" % counter1
+
+func _on_minus_pressed1() -> void:
+	counter1 -= 1
+	update_label1()
+
+func _on_maisnus_pressed1() -> void:
+	counter1 += 1
+	update_label1()
+
+var counter2: int = 0
+
+@onready var counter_label2: Label = $"itaipava/ItaLat="
+@onready var mais_nus2: Button = $"itaipava/ItaLat+"
+@onready var minus_button2: Button = $"itaipava/ItaLat-"
+
+func _ready2() -> void:
+	mais_nus2.pressed.connect(_on_maisnus_pressed2)
+	minus_button2.pressed.connect(_on_minus_pressed2)
+	update_label2()
+
+func update_label2() -> void:
+	counter_label2.text = "%d" % counter2
+
+func _on_minus_pressed2() -> void:
+	counter2 -= 1
+	update_label2()
+
+func _on_maisnus_pressed2() -> void:
+	counter2 += 1
+	update_label2()
+
+var counter3: int = 0
+
+@onready var counter_label3: Label = $"itaipava/ItaLão="
+@onready var mais_nus3: Button = $"itaipava/ItaLão+"
+@onready var minus_button3: Button = $"itaipava/ItaLão-"
+
+func _ready3() -> void:
+	mais_nus3.pressed.connect(_on_maisnus_pressed3)
+	minus_button3.pressed.connect(_on_minus_pressed3)
+	update_label3()
+
+func update_label3() -> void:
+	counter_label3.text = "%d" % counter3
+
+func _on_minus_pressed3() -> void:
+	counter3 -= 1
+	update_label3()
+
+func _on_maisnus_pressed3() -> void:
+	counter3 += 1
+	update_label3()
+
+var counter4: int = 0
+
+@onready var counter_label4: Label = $"brahama/Bra500="
+@onready var mais_nus4: Button = $"brahama/Bra500+"
+@onready var minus_button4: Button = $"brahama/Bra500-"
+
+func _ready4() -> void:
+	mais_nus4.pressed.connect(_on_maisnus_pressed4)
+	minus_button4.pressed.connect(_on_minus_pressed4)
+	update_label4()
+
+func update_label4() -> void:
+	counter_label4.text = "%d" % counter4
+
+func _on_minus_pressed4() -> void:
+	counter4 -= 1
+	update_label4()
+
+func _on_maisnus_pressed4() -> void:
+	counter4 += 1
+	update_label4()
+
+var counter5: int = 0
+
+@onready var counter_label5: Label = $"brahama/Bra1l="
+@onready var mais_nus5: Button = $"brahama/Bra1l+"
+@onready var minus_button5: Button = $"brahama/Bra1l-"
+
+func _ready5() -> void:
+	mais_nus5.pressed.connect(_on_maisnus_pressed5)
+	minus_button5.pressed.connect(_on_minus_pressed5)
+	update_label5()
+
+func update_label5() -> void:
+	counter_label5.text = "%d" % counter5
+
+func _on_minus_pressed5() -> void:
+	counter5 -= 1
+	update_label5()
+
+func _on_maisnus_pressed5() -> void:
+	counter5 += 1
+	update_label5()
+
+var counter6: int = 0
+
+@onready var counter_label6: Label = $"brahama/BraLat="
+@onready var mais_nus6: Button = $"brahama/BraLat+"
+@onready var minus_button6: Button = $"brahama/BraLat-"
+
+func _ready6() -> void:
+	mais_nus6.pressed.connect(_on_maisnus_pressed6)
+	minus_button6.pressed.connect(_on_minus_pressed6)
+	update_label6()
+
+func update_label6() -> void:
+	counter_label6.text = "%d" % counter6
+
+func _on_minus_pressed6() -> void:
+	counter6 -= 1
+	update_label6()
+
+func _on_maisnus_pressed6() -> void:
+	counter6 += 1
+	update_label6()
+
+var counter7: int = 0
+
+@onready var counter_label7: Label = $"refrigerantes/CoCo="
+@onready var mais_nus7: Button = $"refrigerantes/Coco+"
+@onready var minus_button7: Button = $"refrigerantes/CoCo-"
+
+func _ready7() -> void:
+	mais_nus7.pressed.connect(_on_maisnus_pressed7)
+	minus_button7.pressed.connect(_on_minus_pressed7)
+	update_label7()
+
+func update_label7() -> void:
+	counter_label7.text = "%d" % counter7
+
+func _on_minus_pressed7() -> void:
+	counter7 -= 1
+	update_label7()
+
+func _on_maisnus_pressed7() -> void:
+	counter7 += 1
+	update_label7()
+
+var counter8: int = 0
+
+@onready var counter_label8: Label = $"refrigerantes/Fu="
+@onready var mais_nus8: Button = $"refrigerantes/Fu+"
+@onready var minus_button8: Button = $"refrigerantes/Fu-"
+
+func _ready8() -> void:
+	mais_nus8.pressed.connect(_on_maisnus_pressed8)
+	minus_button8.pressed.connect(_on_minus_pressed8)
+	update_label8()
+
+func update_label8() -> void:
+	counter_label8.text = "%d" % counter8
+
+func _on_minus_pressed8() -> void:
+	counter8 -= 1
+	update_label8()
+
+func _on_maisnus_pressed8() -> void:
+	counter8 += 1
+	update_label8()
+
+var counter9: int = 0
+
+@onready var counter_label9: Label = $"refrigerantes/Fl="
+@onready var mais_nus9: Button = $"refrigerantes/Fl+"
+@onready var minus_button9: Button = $"refrigerantes/Fl-"
+
+func _ready9() -> void:
+	mais_nus9.pressed.connect(_on_maisnus_pressed9)
+	minus_button9.pressed.connect(_on_minus_pressed9)
+	update_label9()
+
+func update_label9() -> void:
+	counter_label9.text = "%d" % counter9
+
+func _on_minus_pressed9() -> void:
+	counter9 -= 1
+	update_label9()
+
+func _on_maisnus_pressed9() -> void:
+	counter9 += 1
+	update_label9()
+
+var counter10: int = 0
+
+@onready var counter_label10: Label = $"refrigerantes/Fli="
+@onready var mais_nus10: Button = $"refrigerantes/Fli+"
+@onready var minus_button10: Button = $"refrigerantes/Fli-"
+
+func _ready10() -> void:
+	mais_nus10.pressed.connect(_on_maisnus_pressed10)
+	minus_button10.pressed.connect(_on_minus_pressed10)
+	update_label10()
+
+func update_label10() -> void:
+	counter_label10.text = "%d" % counter10
+
+func _on_minus_pressed10() -> void:
+	counter10 -= 1
+	update_label10()
+
+func _on_maisnus_pressed10() -> void:
+	counter10 += 1
+	update_label10()
+
+var counter11: int = 0
+
+@onready var counter_label11: Label = $"refrigerantes/Fg="
+@onready var mais_nus11: Button = $"refrigerantes/Fg+"
+@onready var minus_button11: Button = $"refrigerantes/Fg-"
+
+func _ready11() -> void:
+	mais_nus11.pressed.connect(_on_maisnus_pressed11)
+	minus_button11.pressed.connect(_on_minus_pressed11)
+	update_label11()
+
+func update_label11() -> void:
+	counter_label11.text = "%d" % counter11
+
+func _on_minus_pressed11() -> void:
+	counter11 -= 1
+	update_label11()
+
+func _on_maisnus_pressed11() -> void:
+	counter11 += 1
+	update_label11()
+
+var counter12: int = 0
+
+@onready var counter_label12: Label = $"diversos/Vt="
+@onready var mais_nus12: Button = $"diversos/Vt+"
+@onready var minus_button12: Button = $"diversos/Vt-"
+
+func _ready12() -> void:
+	mais_nus12.pressed.connect(_on_maisnus_pressed12)
+	minus_button12.pressed.connect(_on_minus_pressed12)
+	update_label12()
+
+func update_label12() -> void:
+	counter_label12.text = "%d" % counter12
+
+func _on_minus_pressed12() -> void:
+	counter12 -= 1
+	update_label12()
+
+func _on_maisnus_pressed12() -> void:
+	counter12 += 1
+	update_label12()
+
+var counter13: int = 0
+
+@onready var counter_label13: Label = $"diversos/Vb="
+@onready var mais_nus13: Button = $"diversos/Vb+"
+@onready var minus_button13: Button = $"diversos/Vb-"
+
+func _ready13() -> void:
+	mais_nus13.pressed.connect(_on_maisnus_pressed13)
+	minus_button13.pressed.connect(_on_minus_pressed13)
+	update_label13()
+
+func update_label13() -> void:
+	counter_label13.text = "%d" % counter13
+
+func _on_minus_pressed13() -> void:
+	counter13 -= 1
+	update_label13()
+
+func _on_maisnus_pressed13() -> void:
+	counter13 += 1
+	update_label13()
+
+var counter14: int = 0
+
+@onready var counter_label14: Label = $"diversos/Pin="
+@onready var mais_nus14: Button = $"diversos/Pin+"
+@onready var minus_button14: Button = $"diversos/Pin-"
+
+func _ready41() -> void:
+	mais_nus14.pressed.connect(_on_maisnus_pressed14)
+	minus_button14.pressed.connect(_on_minus_pressed14)
+	update_label14()
+
+func update_label14() -> void:
+	counter_label14.text = "%d" % counter14
+
+func _on_minus_pressed14() -> void:
+	counter14 -= 1
+	update_label14()
+
+func _on_maisnus_pressed14() -> void:
+	counter14 += 1
+	update_label14()
+
+var counter15: int = 0
+
+@onready var counter_label15: Label = $"diversos/Pinc="
+@onready var mais_nus15: Button = $"diversos/Pinc+"
+@onready var minus_button15: Button = $"diversos/Pinc-"
+
+func _ready15() -> void:
+	mais_nus15.pressed.connect(_on_maisnus_pressed15)
+	minus_button15.pressed.connect(_on_minus_pressed15)
+	update_label15()
+
+func update_label15() -> void:
+	counter_label15.text = "%d" % counter15
+
+func _on_minus_pressed15() -> void:
+	counter15 -= 1
+	update_label15()
+
+func _on_maisnus_pressed15() -> void:
+	counter15 += 1
+	update_label15()
+
+var counter16: int = 0
+
+@onready var counter_label16: Label = $"diversos/Dre="
+@onready var mais_nus16: Button = $"diversos/Dre+"
+@onready var minus_button16: Button = $"diversos/Dre-"
+
+func _ready61() -> void:
+	mais_nus16.pressed.connect(_on_maisnus_pressed16)
+	minus_button16.pressed.connect(_on_minus_pressed16)
+	update_label16()
+
+func update_label16() -> void:
+	counter_label16.text = "%d" % counter16
+
+func _on_minus_pressed16() -> void:
+	counter16 -= 1
+	update_label16()
+
+func _on_maisnus_pressed16() -> void:
+	counter16 += 1
+	update_label16()
